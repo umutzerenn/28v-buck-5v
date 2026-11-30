@@ -1,0 +1,12 @@
+# KiCad
+*.lck
+*-backups/
+.history/
+fp-info-cache
+*.kicad_prl
+_autosave-*
+# LTspice
+*.raw
+*.log
+*.op.raw
+*.db
