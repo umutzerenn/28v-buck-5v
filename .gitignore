@@ -10,3 +10,7 @@ _autosave-*
 *.log
 *.op.raw
 *.db
+# Datasheets (vendor copyright, not redistributed)
+docs/datasheets/
+
+
