@@ -1,0 +1,10 @@
+﻿"Symbol";"Value";"Unit";
+"TraceParts.PartNumber";"33-12012026-074690";"";
+"REFERENCE";"436500300";"";
+"TraceParts.PartTitle";"Micro-Fit 3.0";"";
+"TraceParts.InstanceId";"33-12012026-074690EWE5IN5SETEGJZENJQ6GICBSB";"";
+"SUPPLIER";"Molex";"";
+"DESIGN";"Micro-Fit 3.0 Right-Angle Header, 3.00mm Pitch, Single Row, 3 Circuits, with Snap-in Plastic Peg PCB Lock, 1.52µm Matte Tin Plating, Glow-Wire Capable, Black";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"TraceParts.PartLanguage";"en";"";
+"TraceParts.PartVersion";"1.1.7";"";

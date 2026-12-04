@@ -304,7 +304,7 @@
 				)
 			)
 			(pin passive line
-				(at -11.43 -2.54 0)
+				(at -12.7 -2.54 0)
 				(length 2.54)
 				(name "RT"
 					(effects
