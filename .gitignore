@@ -14,3 +14,7 @@ _autosave-*
 docs/datasheets/
 
 
+
+# Backups / temp
+*.bak
+_to_delete/
