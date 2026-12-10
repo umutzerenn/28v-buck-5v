@@ -1,0 +1,23 @@
+** Drc report for 28v-buck-5v.kicad_pcb **
+** Created on 2026-12-10T22:10:43 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 1 DRC violations **
+[starved_thermal]: Thermal relief connection to zone incomplete (layer In2.Cu; zone min spoke count 2; actual 1)
+    Local override; error (excluded)
+    @(132.5500 mm, 78.2000 mm): Zone [GND] on In2.Cu, priority 2
+    @(158.6000 mm, 85.4000 mm): PTH pad 2 [GND] of J2
+    J2 pin 2, In1 ve B.Cu'da tam GND bağlantılı; In2'de VOUT bölgesi içinde.
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
